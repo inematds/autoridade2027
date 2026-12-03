@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+
+<!--
+  Guia (ES) do kit "Autoridade 2027". Versões: en/ e es/. Números: seção #prova (páginas lidas em 03/12/2026) e README.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Autoridad 2027: ¿fin de los influencers? Graba lo que viviste</title>
+<meta content="Kit gratuito de INEMA. El profesional en 2027: la IA ya responde lo que está en los libros. Convierte tu experiencia en ocho videos en YouTube para la persona correcta." name="description"/>
+<meta content="Autoridad 2027: ¿fin de los influencers?" property="og:title"/>
+<meta content="La IA ya sabe lo que tú sabes. Graba lo que viviste. Kit gratis en inema.club, directo en internet." property="og:description"/>
+<meta content="https://inematds.github.io/autoridade2027/guia/assets/banner-es.jpg" property="og:image"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
+    --link:#FACC15; --foco:#FACC15;
+    --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo: só a marca e o idioma */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO: o teste dos 5 segundos acontece aqui */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
+  .hero h1{letter-spacing:-.03em}
+  .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
+  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem;color:var(--txt)}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em;color:var(--txt)}
+
+  /* caixa de imagem que ainda não existe */
+  .ph{margin:0;border:1.5px dashed var(--dash);border-radius:16px;background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(127,127,150,.07) 14px 28px),var(--bg2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:18px;color:var(--mut)}
+  .ph svg{width:26px;height:26px}
+  .ph b{font:600 .8125rem/1.35 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--txt)}
+  .ph span{font-size:.9rem;line-height:1.4;max-width:26em}
+  .antesdepois{padding:0;aspect-ratio:4/3;position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:stretch;gap:0;overflow:hidden}
+  .antesdepois .lado{display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:16px;text-align:left}
+  .antesdepois .lado + .lado{border-left:1.5px dashed var(--dash);background:rgba(250,204,21,.06)}
+  .antesdepois .rot{font:800 .8125rem Sora,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--txt)}
+  .antesdepois .lado span{font-size:.9rem;max-width:none}
+  .antesdepois .selo{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:max-content;max-width:86%;display:flex;flex-direction:column;align-items:center;gap:8px;background:var(--bg);border:1px solid var(--dash);border-radius:12px;padding:12px 16px}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:38em}
+
+  /* passos: todos com a mesma forma */
+  .passos{margin-top:34px;display:grid;gap:16px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+  .passo > *{min-width:0}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:124px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.vigia{background:var(--fill);border-color:var(--fill);color:var(--tinta)}   /* o programa do kit */
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}            /* a IA: outra peça, outra cor */
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+  .ph-passo{aspect-ratio:4/3}
+  .dica{grid-column:1/-1;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px}
+  .dica b{font-family:Sora,sans-serif;font-weight:600}
+
+  /* vídeos: dois curtos, em pé */
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,230px));gap:16px;margin-top:26px}
+  .ph-short{aspect-ratio:9/16;padding:14px}
+
+  /* precisa / não faz */
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .depois{margin-top:18px;color:var(--mut);font-size:.97rem;display:grid;gap:6px}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  /* fecho */
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;gap:34px;padding-top:34px;padding-bottom:48px}
+    .antesdepois{aspect-ratio:16/10}
+    .passo{grid-template-columns:1fr;gap:18px}
+    .ph-passo{aspect-ratio:16/9}
+    .duas{grid-template-columns:1fr}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .nome{margin-bottom:12px;font-size:.875rem}
+    .antesdepois{aspect-ratio:4/3} .antesdepois .selo{top:30%}
+    .lead{margin-top:16px}
+    .cta{margin-top:20px} .cta .btn{flex:1 1 auto}
+    .fatos{margin-top:20px}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .tag{margin-top:0}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .ph-short{padding:10px}
+    .pedido-barra .btn{width:100%}
+  }
+  /* ===== v2 completo: o que voltou ===== */
+  :root{--azul:#3B9EFF}
+  body.light{--azul:#0b63c4}
+  .topo .wrap{flex-wrap:wrap}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut);font-weight:600}
+  .menu a:hover{color:var(--txt)}
+  /* nome forte: VIGIA grande em azul (regra V11 do banner) + o nome do kit */
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{font-size:clamp(2.1rem,4.6vw,3.2rem)}
+  .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+  .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+  /* passos sem imagem: uma coluna */
+  .passos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .passo{grid-template-columns:1fr;display:block}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  /* três jeitos */
+  .jeitos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+  .jeito{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+  .jeito:first-child{border-color:var(--fill)}
+  .jeito .num{font:600 .75rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jeito h3{font-size:1.35rem;font-weight:800}
+  .jeito .bom{font-weight:600}
+  .jeito p{font-size:.97rem}
+  .jeito .origem{margin-top:auto;color:var(--mut);font-size:.88rem}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash);color:var(--txt)}
+  .tabela-wrap{overflow-x:auto;margin-top:22px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;color:var(--mut);white-space:nowrap}
+  /* silêncio / bilhete */
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .mut{color:var(--mut);font-size:.97rem}
+  .partes{margin:12px 0 0;padding-left:1.3em;display:grid;gap:8px}
+  .bloco .lista{margin:8px 0 12px}
+  /* vídeos */
+  .videos{grid-template-columns:repeat(2,minmax(0,260px))}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+  /* prova */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.2rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+  #prova .sub{margin-top:20px;max-width:52em;font-size:.93rem}
+  @media (max-width:900px){
+    .publicos,.jeitos{grid-template-columns:1fr}
+    .passos{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+  }
+  @media (max-width:480px){
+    .numeros{grid-template-columns:1fr}
+    .videos{grid-template-columns:1fr 1fr}
+  }
+  .largo.m{max-width:760px}
+  /* topo: a imagem da direita ocupa a altura do texto, sem flutuar */
+  .hero .wrap{align-items:stretch}
+  .hero-img{display:flex}
+  .hero-img img{width:100%;height:100%;object-fit:cover}
+  .largo.topo-sec{margin:0 0 40px}
+  @media (max-width:900px){ .hero-img img{height:auto;aspect-ratio:3/2} }
+  .diag{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:14px 10px 6px;position:relative}
+  .diag svg{width:100%;height:auto;display:block}
+  .diag .ctl{display:flex;justify-content:space-between;align-items:center;padding:4px 8px 8px;font:600 .78rem Sora;color:var(--mut)}
+  .diag .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora;cursor:pointer}
+  .diag .ctl button:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
+  .nd rect{fill:var(--nd);stroke:var(--line);stroke-width:1.5;transition:fill .35s,stroke .35s}
+  .nd.on rect{fill:var(--ndon);stroke:var(--amb)}
+  .nd.wait rect{stroke:var(--amb);stroke-dasharray:6 5}
+  .nd .t{font:700 15px Sora,sans-serif;fill:var(--txt)}
+  .nd .s{font:400 12.5px Inter,sans-serif;fill:var(--mut)}
+  .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
+  .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
+  .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
+  body.light .ping{fill:#854d0e}
+  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
+  .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
+  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
+  .h-top{grid-area:top}.h-bot{grid-area:bot}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+  .h-bot .lead{margin-top:0}
+  /* fluxo do vigia ao lado dos 4 passos */
+  .fluxo{display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px;margin-top:30px;align-items:start}
+  .fluxo-diag{position:sticky;top:16px}
+  .fluxo .passos{margin-top:0;grid-template-columns:1fr}
+  .legenda{color:var(--mut);font-size:.85rem;margin-top:8px;text-align:center}
+  .jeito .diag{margin-bottom:6px}
+  .ver-fluxo{font:600 .85rem Sora,sans-serif;text-decoration:none}
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1"}
+    .fluxo{grid-template-columns:1fr}
+    .fluxo-diag{position:static;max-width:380px;margin:0 auto;width:100%}
+  }
+  /* v2.3 */
+  .hero .wrap{align-items:start}
+  .h-top .lead{margin-top:18px}
+  .h-bot{align-self:start}
+  .hero .f1{align-self:start}
+  .hero .f2{align-self:center}
+  .fluxo-baixo{max-width:420px;margin:26px auto 0}
+  .passos{grid-template-columns:1fr !important;max-width:860px}
+  .kicker{font:800 .8rem Sora,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--amb-t);margin-bottom:10px}
+  .kicker-s{font:700 .78rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:10px;text-align:center}
+  .diags3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .questao .sub{margin-top:12px}
+  @media (max-width:900px){
+    .diags3{grid-template-columns:1fr;max-width:420px;margin:0 auto}
+  }
+  /* v2.4: respiro */
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+  .largo.topo-sec{margin:0}
+  #jeitos .jeitos{gap:24px;margin-top:32px}
+  #jeitos .tabela-wrap{margin-top:48px}
+  #jeitos .kicker-s{margin-top:56px !important;margin-bottom:16px}
+  #jeitos .diags3{gap:24px}
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+  /* v2.5 */
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:340px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .origem{color:var(--mut);font-size:.9rem}
+  .jl-txt .analogia{margin-top:4px}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+  @media (max-width:900px){.jeito-l{grid-template-columns:1fr}.jl-diag{max-width:380px;width:100%;margin:0 auto}}
+
+/* mídia nas faixas */
+.jl-diag .midia{width:100%;border-radius:14px;display:block;aspect-ratio:16/9;object-fit:cover;background:#000}
+.jl-diag .par{display:grid;grid-template-columns:1fr;gap:10px}
+.hero .manchete{font-size:clamp(1.7rem,3.6vw,2.5rem)}
+@media (max-width:760px){.hero .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}}
+.hero .f2,.hero .f1{align-self:start}
+
+  .jl-diag .midia{height:auto}
+  @media (max-width:640px){.tabela{min-width:0;font-size:.86rem}.tabela th,.tabela td{padding:10px 8px}.tabela tbody th{white-space:normal}.tabela-wrap{background:none}.tabela-wrap::before{display:none}}
+  h3.m{margin-top:34px}
+  .calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:18px}
+  .calc label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
+  .calc input{width:100%;min-height:46px;border-radius:10px;border:1px solid var(--dash);background:var(--bg2);color:var(--txt);padding:.5em .8em;font:600 1.05rem Inter,sans-serif}
+  .res{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+  .res .numero b{overflow-wrap:anywhere}
+  @media (max-width:480px){.res{grid-template-columns:1fr}}
+  .bloco.calcb{margin-top:22px}
+</style>
+<link href="https://inematds.github.io/autoridade2027/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/autoridade2027/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/autoridade2027/guia/es/" hreflang="es" rel="alternate"/></head>
+<body>
+<div class="topo"><div class="wrap">
+<span class="marca">
+<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<span aria-hidden="true" class="sep">-</span>
+<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+</span>
+<nav aria-label="Secciones" class="menu">
+<a href="#jeitos">8 videos</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#video">Videos</a><a href="#prova">Medido</a>
+</nav>
+<span aria-label="Idioma" class="lang">
+<a href="../">PT</a>
+<a href="../en/">EN</a>
+<a aria-current="true" class="on" href="./">ES</a>
+</span>
+</div></div>
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="vigia">Autoridad</span> <span class="esp">2027</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">¿El fin de los influencers?</span> <span class="l">La IA sabe lo que tú sabes.</span> <span class="l"><em>Graba lo que viviste.</em></span></span>
+</h1>
+<p class="lead">El influencer no se acaba, pero en 2027 será más difícil que un canal nuevo viva de los anuncios en YouTube. Y la IA responde en segundos lo que tú tardaste años en estudiar. Lo que ella no tiene es tu experiencia. Este kit te ayuda a convertirla en ocho videos para la persona indicada, la que necesita lo que tú haces.</p>
+</div>
+<figure class="f2"><img alt="Autoridad 2027: ¿fin de los influencers? Graba lo que viviste" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Ir al pedido</a>
+<a class="btn ghost" href="#video">Ver los videos</a>
+</div>
+<ul class="fatos">
+<li><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg><span>Kit gratuito y abierto. Pegas un pedido en ChatGPT, en Claude o en Gemini, incluso desde el celular.</span></li>
+<li><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg><span>Necesitas un celular y ganas de contar lo que viviste.</span></li>
+<li><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg><span>Oficial: el 1 de febrero de 2027, YouTube pasa de 4.000 a 8.000 horas de reproducción para que un canal nuevo gane con anuncios.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Profesional con blazer, confiada, frente a un micrófono" height="734" src="../assets/hero.jpg" width="1100"/></figure>
+</div></header>
+<main>
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">En una frase</p>
+<p class="frase"><strong>Quieres que te busquen por lo que sabes hacer, aunque la IA responda todo.</strong> Autoridad 2027 organiza tu experiencia en ocho videos de YouTube, para una persona con un problema:</p>
+<ul class="tres-j">
+<li><b>3 videos del problema</b>: percibe que entiendes lo que está pasando;</li>
+<li><b>3 videos de tu manera de hacerlo</b>: ve cómo lo resuelves;</li>
+<li><b>2 videos de prueba</b>: ve que funciona, y dónde no funciona.</li>
+</ul>
+<p class="mut">El influencer vive de mucha gente mirando. La autoridad vive de que la persona correcta confíe. El video no es el producto: es la puerta de entrada a tu trabajo.</p>
+</div></div></section>
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quién</p>
+<h2>Es para ti si…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Dentista explica con un modelo de diente a un celular en un trípode" height="506" loading="lazy" src="../assets/quem-liberal.jpg" width="760"/>
+<h3>Eres profesional independiente</h3>
+<p>Abogado, dentista, arquitecta, contador. El cliente llega habiéndole preguntado ya a la IA. Muestra el criterio que ella no tiene, dentro de las reglas de publicidad de tu colegio profesional.</p>
+<p class="usa">Usa: <b>los 8 videos y la ficha</b></p></article>
+<article class="pub"><img alt="Mecánica muestra una pieza gastada a un celular apoyado en el auto" height="506" loading="lazy" src="../assets/quem-oficio.jpg" width="760"/>
+<h3>Vives de un oficio</h3>
+<p>Mecánica, cocina, obra, belleza. Resuelves todos los días lo que mucha gente busca en internet. Solo te falta grabar una vez lo que ya explicas en el mostrador.</p>
+<p class="usa">Usa: <b>el pedido de la entrevista y los 3 del problema</b></p></article>
+<article class="pub"><img alt="Hombre de cabello canoso habla al celular en la mesa de su casa" height="506" loading="lazy" src="../assets/quem-virada.jpg" width="760"/>
+<h3>Estás cambiando de rumbo</h3>
+<p>Dejaste tu empleo, quieres volver o empezar por cuenta propia. Los años de experiencia no caben en un currículum, pero caben en ocho videos.</p>
+<p class="usa">Usa: <b>los 8 videos y el marcador</b></p></article>
+</div>
+</div></section>
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Los pasos: una persona, su pregunta, 3 videos del problema, 3 de tu manera de hacerlo, 2 de prueba y el marcador" height="788" loading="lazy" src="../assets/banner-grade-es.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Cómo funciona</p>
+<h2>De tu experiencia al primer video, en 5 pasos</h2>
+<p class="sub">La IA pregunta, organiza y revisa. La historia, el rostro y la decisión son tuyos.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Cuenta lo que solo tú viviste</h3></header>
+<div class="quem"><span class="tag ia">La IA</span><p>Te entrevista, una pregunta a la vez: qué te piden siempre, qué salió mal, con qué consejo común no estás de acuerdo.</p></div>
+<div class="quem"><span class="tag">Tú</span><p>Responde a tu manera, hablando o escribiendo.</p></div>
+<p class="porque"><span>Por qué</span>Lo que está en los libros, la IA ya lo responde. Lo que tú viviste solo existe si lo cuentas.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>Elige a una sola persona</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Describe a una persona y el momento que vive. En vez de "pequeñas empresas", "dueña de un salón con 4 empleadas que se llevó un susto con los impuestos este mes" (ejemplo inventado).</p></div>
+<p class="porque"><span>Por qué</span>Un video para todo el mundo, la IA lo hace a montones. Un video para esa persona, con tu vivencia, es más difícil de copiar.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>Encuentra la pregunta que ella escribe</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Escribe su problema en la búsqueda de YouTube y anota lo que la búsqueda sugiere. Una de esas preguntas se convierte en el video 1.</p></div>
+<p class="porque"><span>Por qué</span>Ella no busca tu nombre. Busca el problema.</p>
+</article>
+<article class="passo">
+<header><span class="n">4</span><h3>Arma y revisa la ficha de los 8 videos</h3></header>
+<div class="quem"><span class="tag ia">La IA</span><p>Completa la ficha con lo que contaste y pregunta lo que falte.</p></div>
+<div class="quem"><span class="tag vigia">El programa</span><p>Avisa si el público es vago, si falta vivencia en un video, si la prueba no tiene autorización o si el título promete dinero.</p></div>
+<p class="porque"><span>Por qué</span>Es más barato corregir la ficha que volver a grabar el video.</p>
+</article>
+<article class="passo">
+<header><span class="n">5</span><h3>Graba, publica y lee el marcador</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Graba con el celular, un video a la vez, y anota cuántas personas te buscaron después de cada uno.</p></div>
+<div class="quem"><span class="tag vigia">El programa</span><p>Suma todo por tema y muestra cuál trae conversación y clientes, y cuál trae solo visualizaciones.</p></div>
+<p class="porque"><span>Por qué</span>Un like no te dice quién te va a contratar. Una conversación sí.</p>
+</article>
+</div>
+</div></section>
+<section id="jeitos"><div class="wrap">
+<p class="kicker">Los 8 videos</p>
+<h2>Tres partes. Cada una responde una duda de quien mira.</h2>
+<p class="sub">El ejemplo es inventado: una contadora que quiere ayudar a dueñas de salones de belleza.</p>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="jl-diag"><img alt="Dueña de salón preocupada por las cuentas en el salón vacío" class="midia" height="675" loading="lazy" src="../assets/v-problema.jpg" width="1200"/></div>
+<div class="jl-txt">
+<p class="num">Parte 1 · videos 1 a 3</p>
+<h3>El problema</h3>
+<p class="bom">Responde: "¿esta persona entiende lo que estoy viviendo?"</p>
+<p>Cada video trata un solo dolor, con las palabras de ella. Muestras que ya viste eso muchas veces y explicas por qué ocurre.</p>
+<p class="analogia"><b>Como en el día a día:</b> el mecánico que describe el ruido de tu auto antes de que termines la frase. Ya confías en él.</p>
+<ul class="chips"><li>un dolor por video</li><li>sus palabras</li><li>sin vender nada</li></ul>
+<p class="origem">Ejemplo: "¿Tu salón siempre está lleno y no te sobra dinero?"</p>
+</div>
+</article>
+<article class="jeito-l">
+<div class="jl-diag"><img alt="Una contadora le muestra una tabla simple a la dueña del salón mientras un celular graba" class="midia" height="675" loading="lazy" src="../assets/v-jeito.jpg" width="1200"/></div>
+<div class="jl-txt">
+<p class="num">Parte 2 · videos 4 a 6</p>
+<h3>Tu manera de hacerlo</h3>
+<p class="bom">Responde: "¿sabe resolverlo?"</p>
+<p>Enseña un pedazo real de lo que haces, que se pueda usar hoy. Si no estás de acuerdo con un consejo común y tienes motivo, dilo y explícalo.</p>
+<p class="analogia"><b>Como en el día a día:</b> la cocinera que muestra el punto de la masa. Tú aprendes el punto y aun así quieres comer lo que ella prepara.</p>
+<ul class="chips"><li>un paso que funciona</li><li>el motivo</li><li>tu opinión con fundamento</li></ul>
+<p class="origem">Ejemplo: "Facturar más no lo resuelve: qué mirar antes"</p>
+</div>
+</article>
+<article class="jeito-l">
+<div class="jl-diag"><img alt="Dueña de salón sonríe con una tarjeta roja y una verde en las manos" class="midia" height="675" loading="lazy" src="../assets/v-prova.jpg" width="1200"/></div>
+<div class="jl-txt">
+<p class="num">Parte 3 · videos 7 y 8</p>
+<h3>La prueba</h3>
+<p class="bom">Responde: "¿esto funciona de verdad?"</p>
+<p>Un caso tuyo, o de alguien que lo autorizó, con el antes y el después. El otro video cuenta lo que no salió bien y lo que cambiaste. Al final, el próximo paso: una conversación, una evaluación, un servicio.</p>
+<p class="analogia"><b>Como en el día a día:</b> la foto de la obra antes y después, con el albañil contando también lo que tuvo que rehacer.</p>
+<ul class="chips"><li>caso real y autorizado</li><li>lo que falló también</li><li>un solo próximo paso</li></ul>
+<p class="origem">Ejemplo: "Lo que no funcionó y lo que cambié en el método"</p>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>Influencer</th><th>Autoridad</th></tr></thead>
+<tbody>
+<tr><th>Necesita</th><td>mucha gente mirando</td><td>la persona indicada confiando</td></tr>
+<tr><th>Vende</th><td>atención</td><td>solución</td></tr>
+<tr><th>Quién paga</th><td>la plataforma y las marcas</td><td>el cliente</td></tr>
+<tr><th>Mide</th><td>visualización y seguidor</td><td>conversación y cliente</td></tr>
+</tbody>
+</table>
+</div>
+<p class="sub">Son dos trabajos diferentes, y se puede tener los dos. En la investigación de la sección Medido, quienes más influyen en la compra son justamente los influencers especialistas.</p>
+</div></section>
+<section id="importantes"><div class="wrap">
+<p class="kicker">Preguntas importantes</p>
+<h2>Tres preguntas antes de grabar el primer video</h2>
+<div class="questao" id="fim">
+<h3 class="q-tit"><span>1</span>¿Se acabó el influencer?</h3>
+<p class="sub">No. En 2026, el 81% de los brasileños consultados ya había comprado algo recomendado por un influencer (<a href="https://www.meioemensagem.com.br/midia/instagram-lidera-a-influencia-na-decisao-de-compra" rel="noopener" target="_blank">YouPix y Nielsen, mayo de 2026</a>). Lo que cambia en 2027 es el listón para que un canal nuevo gane con anuncios.</p>
+<figure class="largo m"><img alt="Un escenario de influencer vacío y apagado junto a una cocinera iluminada trabajando con gente atenta" height="800" loading="lazy" src="../assets/q-plateia.jpg" width="1200"/></figure>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th>Para que un canal nuevo gane con anuncios</th><th>Hoy</th><th>A partir del 1/02/2027</th></tr></thead>
+<tbody>
+<tr><th>Suscriptores</th><td>1.000</td><td>1.000</td></tr>
+<tr><th>Horas vistas en 12 meses</th><td>4.000</td><td>8.000</td></tr>
+<tr><th>o visualizaciones de Shorts en 90 días</th><td>10 millones</td><td>20 millones</td></tr>
+</tbody>
+</table>
+</div>
+<p class="sub">8.000 horas es como 96 mil personas viendo 5 minutos cada una. Quien ya está en el programa de socios no se ve afectado por esta nueva entrada, pero debe aceptar los nuevos términos a más tardar el 31/01/2027 y, en los Shorts, solo reparte los ingresos quien tenga 10 millones de visualizaciones en 90 días. Y para publicar y ser buscado por un cliente no existe ningún listón. Fuentes: <a href="https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/" rel="noopener" target="_blank">blog de YouTube</a> y <a href="https://support.google.com/youtube/answer/72851?hl=en" rel="noopener" target="_blank">Ayuda de YouTube</a>.</p>
+</div>
+<div class="questao" id="plateia">
+<h3 class="q-tit"><span>2</span>¿Y si lo ve poca gente?</h3>
+<p class="sub">Poca gente puede bastar, si es la gente indicada. Haz la cuenta con tus números. Los que aparecen aquí son solo un ejemplo.</p>
+<div class="bloco calcb">
+<h3>El mismo video, pagado de dos maneras</h3>
+<div class="calc" id="calc">
+<label>Visualizaciones<input id="cV" inputmode="decimal" min="1" type="number" value="2000"/></label>
+<label>Anuncio: R$ por cada mil visualizaciones<input id="cR" inputmode="decimal" min="0" step="any" type="number" value="5"/></label>
+<label>Clientes que llegaron por el video<input id="cF" inputmode="decimal" min="0" type="number" value="1"/></label>
+<label>Valor de tu servicio (R$)<input id="cP" inputmode="decimal" min="0" step="any" type="number" value="800"/></label>
+</div>
+<div aria-live="polite" class="res">
+<div class="numero"><b id="oA">R$ 10,00</b><span>por anuncios, si el canal ya puede ganar con anuncios</span></div>
+<div class="numero"><b id="oC">R$ 800,00</b><span>por clientes, antes de tus costos</span></div>
+</div>
+<p class="mut">Al principio puede ser cero clientes. Pon cero y mira: sin un próximo paso claro en el video, la cuenta de la autoridad también da cero. Nada de lo que escribes sale de esta página.</p>
+</div>
+</div>
+<div class="questao" id="ia">
+<h3 class="q-tit"><span>3</span>¿Por qué YouTube, si todo el mundo le pregunta a la IA?</h3>
+<p class="sub">Porque parte de las respuestas de IA apunta a videos. Y no solo a los famosos.</p>
+<div class="duas">
+<div class="bloco"><h3>Lo que se midió</h3><p>En las respuestas de IA de la búsqueda de Google, YouTube es el sitio más citado. De cada 10 videos largos que citan las tres IA de Google (AI Overviews, Modo IA y Gemini), casi 7 tienen menos de 10 mil visualizaciones.</p><p class="medido">El video también queda en línea y se puede encontrar con la pregunta meses después.</p></div>
+<div class="bloco"><h3>El límite</h3><p>La medición se hizo en Estados Unidos, en inglés. En ChatGPT, YouTube casi no aparece (0,13% de las respuestas con fuente). Y no prueba que un video pequeño sea más citado: muestra que una audiencia grande no es una condición. Y en Brasil la investigación de YouPix pone a Instagram al frente cuando se trata de decidir la compra. YouTube es un buen lugar, no el único. Fuente: <a href="https://www.tryprofound.com/blog/youtube-is-the-most-cited-domain-in-google-ai-overviews-and-ai-mode" rel="noopener" target="_blank">Profound</a>.</p></div>
+</div>
+</div>
+</div></section>
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de empezar</p>
+<h2>Lo que necesitas tener, y lo que el kit no promete</h2>
+<div class="duas">
+<div class="bloco"><h3>Necesitas</h3><ul class="lista sim">
+<li><div><strong>Un celular que grabe video.</strong><span>Y un lugar silencioso, con luz de frente.</span></div></li>
+<li><div><strong>Una experiencia de verdad.</strong><span>Puede ser de trabajo, de oficio o de algo que aprendiste equivocándote.</span></div></li>
+<li><div><strong>Una IA de conversación.</strong><span>Claude, ChatGPT o Gemini sirven para los pedidos. Para el programa que revisa la ficha, usa Claude Code o Codex, que corren en tu computadora.</span></div></li>
+<li><div><strong>Tiempo.</strong><span>Son ocho videos, uno a la vez. Da trabajo.</span></div></li>
+</ul></div>
+<div class="bloco"><h3>El kit no promete</h3><ul class="lista">
+<li><div><strong>Clientes ni ingresos.</strong><span>El método aún no se ha medido con canales de alumnos. El marcador existe para que midas el tuyo.</span></div></li>
+<li><div><strong>Video hecho por la IA en tu lugar.</strong><span>Ella ayuda con la ficha y el guion. Quien cuenta eres tú.</span></div></li>
+<li><div><strong>Pasar por encima de las reglas de tu profesión.</strong><span>Salud, derecho y otras áreas tienen límites de publicidad. Confírmalo con tu colegio profesional, sobre todo antes de mostrar antes y después.</span></div></li>
+<li><div><strong>Usar la historia de otros.</strong><span>Caso de cliente solo con autorización, y sin datos que lo identifiquen si así lo prefiere.</span></div></li>
+</ul></div>
+</div>
+</div></section>
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">En la práctica</p>
+<h2>Dos caminos. Empieza por el más simple.</h2>
+<h3 class="m">Camino 1: en el chat de IA que ya usas, incluso desde el celular</h3>
+<p class="sub">Pega en ChatGPT, en Claude o en Gemini, cambia lo que está entre corchetes y responde la entrevista. Después sigue con los otros pedidos del <a href="https://github.com/inematds/autoridade2027/blob/main/PROMPTS.md" rel="noopener" target="_blank">PROMPTS.md</a> (en portugués). Aquí no hay programa: revisas la ficha leyéndola y anotas contactos y clientes en un cuaderno o planilla.</p>
+<div class="pedido">
+<div class="pedido-barra">
+<p>El texto es para la IA. Tú solo copias.</p>
+<button class="btn" id="copiar" type="button"><span id="copiarTxt">Copiar el pedido</span></button>
+</div>
+<pre id="pedidoTxt">Soy [profesión] desde hace [años]. Entrevístame, una pregunta a la vez, hasta 10 preguntas, para encontrar lo que ya viví y que una IA no sabe: problemas que resuelvo siempre, errores que cometí, cosas en las que cambié de opinión, consejos comunes con los que no estoy de acuerdo. Al final, devuelve una lista solo con lo que conté, en mis palabras. No inventes nada y no completes lo que falte: escribe "falta contar".</pre>
+</div>
+<h3 class="m">Camino 2: con el programa que revisa la ficha, en la computadora</h3>
+<p class="sub">Abre <a href="https://claude.com/product/claude-code" rel="noopener" target="_blank">Claude Code</a> o <a href="https://developers.openai.com/codex" rel="noopener" target="_blank">Codex</a> en una carpeta nueva y pega. Son IAs que modifican archivos y ejecutan programas en tu computadora.</p>
+<div class="pedido">
+<div class="pedido-barra">
+<p>El texto es para la IA. Tú solo copias.</p>
+<button class="btn" id="copiar2" type="button"><span id="copiarTxt2">Copiar el pedido</span></button>
+</div>
+<pre id="pedidoTxt2">Lee el repositorio https://github.com/inematds/autoridade2027 (README, PROMPTS.md y exemplos/ficha.json). Descarga el kit, ejecuta las pruebas (python3 -m unittest discover -s testes) y dime el resultado. Después hazme una entrevista con el pedido 1 de PROMPTS.md, una pregunta a la vez, y sigue conmigo los pedidos 2, 3 y 4. Guarda mi ficha en meus-dados/ficha.json, ejecuta el confere y explícame en lenguaje sencillo qué falta. No inventes ningún caso, cliente ni número: si no te lo conté, pregúntame. No publiques nada y no envíes mis datos a ningún lugar. Responde en español.</pre>
+</div>
+<p class="sub">En ambos caminos: lee la ficha lista, borra todo lo que no viviste y graba el video 1.</p>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>¿Y los otros pedidos?</h3><p class="mut">Son 6 en total, en el <a href="https://github.com/inematds/autoridade2027/blob/main/PROMPTS.md" rel="noopener" target="_blank">PROMPTS.md</a> (en portugués): entrevista, persona, pregunta, los 8 videos, guion y marcador.</p></div>
+<div class="bloco"><h3>¿Dónde descargar?</h3><p class="mut">En el repositorio <a href="https://github.com/inematds/autoridade2027" rel="noopener" target="_blank">github.com/inematds/autoridade2027</a>. Tu IA lo descarga con el pedido de arriba.</p></div>
+<div class="bloco"><h3>¿Es técnico?</h3><p class="mut">Los comandos, archivos y pruebas están en el <a href="https://github.com/inematds/autoridade2027/blob/main/README.es.md#instalación-técnica" rel="noopener" target="_blank">README</a>.</p></div>
+</div>
+</div></div></section>
+<section id="video"><div class="wrap">
+<p class="kicker">Videos</p>
+<h2>¿Prefieres ver? Entiéndelo en pocos minutos</h2>
+<!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+<p class="sub">Los videos de este kit están en producción y se agregarán aquí apenas se publiquen.</p>
+</div></section>
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Los números, con la fuente y la fecha</h2>
+<div class="numeros">
+<div class="numero"><b>8.000 h</b><span>en 12 meses, el doble de hoy, para que un canal nuevo gane con anuncios por el camino de los videos, a partir del 1/02/2027. <a href="https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/" rel="noopener" target="_blank">YouTube, 10/08/2026</a></span></div>
+<div class="numero"><b>48%</b><span>señalan a los influencers especialistas y de nicho como los que más influyen en la compra. Solo el 6% elige por el número de seguidores. <a href="https://www.meioemensagem.com.br/midia/instagram-lidera-a-influencia-na-decisao-de-compra" rel="noopener" target="_blank">YouPix y Nielsen, mil personas en Brasil, mayo de 2026</a></span></div>
+<div class="numero"><b>37%</b><span>de las respuestas de IA de la búsqueda de Google (AI Overviews) que citan alguna fuente citan a YouTube. <a href="https://www.tryprofound.com/blog/youtube-is-the-most-cited-domain-in-google-ai-overviews-and-ai-mode" rel="noopener" target="_blank">Profound, EE. UU., agosto a octubre de 2026</a></span></div>
+<div class="numero"><b>69,3%</b><span>de los videos largos citados por las tres IAs de Google (AI Overviews, Modo IA y Gemini) tienen menos de 10 mil visualizaciones. <a href="https://www.tryprofound.com/blog/youtube-is-the-most-cited-domain-in-google-ai-overviews-and-ai-mode" rel="noopener" target="_blank">Profound, EE. UU., 11 al 18/11/2026</a></span></div>
+</div>
+<p class="sub">Páginas leídas el 03/12/2026. Las reglas de YouTube pueden cambiar: confírmalas en la página oficial. El programa del kit tiene 15 pruebas que pasan; el resultado del método con alumnos aún no se ha medido.</p>
+</div></section>
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Preguntas</p>
+<h2>Preguntas antes de empezar</h2>
+<div class="faq">
+<details><summary>¿Necesito aparecer en el video?</summary><p>Ayuda, porque la confianza tiene rostro. Pero puedes empezar mostrando las manos, la pieza, la planilla o la obra, con tu voz.</p></details>
+<details><summary>¿Y si me da vergüenza?</summary><p>Graba el primero como si le respondieras a un cliente que ya conoces. Nadie tiene que ver el primer intento.</p></details>
+<details><summary>Ya hay mucha gente hablando de mi tema. ¿Todavía vale la pena?</summary><p>El tema puede ser el mismo. La persona que eliges y lo que viviste no lo son.</p></details>
+<details><summary>¿Short o video largo?</summary><p>Los ocho son videos comunes, con el tiempo para responder una pregunta completa. El Short sirve para invitar a verlos.</p></details>
+<details><summary>Tengo empleo. ¿Me sirve?</summary><p>Sirve. El próximo paso puede ser una vacante, una charla o un proyecto. Solo no muestres información de la empresa sin autorización.</p></details>
+</div>
+</div></div></section>
+<section class="fecho"><div class="wrap">
+<h2>¿Qué problema te piden siempre que resuelvas?</h2>
+<p>Ahí empieza tu video 1. Este y otros kits son gratis en <a href="https://inema.club" rel="noopener" target="_blank">inema.club</a>, directo en internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Ir al pedido</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<nav aria-label="Pie de página">
+<span>Autoridad 2027 · kit de INEMA</span>
+<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a href="https://github.com/inematds/autoridade2027" rel="noopener" target="_blank">GitHub</a>
+</nav>
+<button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+(function(){
+  var g=function(i){return document.getElementById(i)}, L=document.documentElement.lang||'pt-BR';
+  function n(i){var v=parseFloat(g(i).value);return isFinite(v)&&v>=0?v:0}
+  function r(v){return v.toLocaleString(L==='es'?'es-AR':L,{style:'currency',currency:'BRL',currencyDisplay:'narrowSymbol'})}
+  function f(){g('oA').textContent=r(n('cV')/1000*n('cR'));g('oC').textContent=r(n('cF')*n('cP'))}
+  g('calc').addEventListener('input',f);f();
+})();
+</script>
+<script>
+(function(){
+  /* tema: sai do topo e vai para o rodapé */
+  var K='autoridade2027-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? 'Tema oscuro' : 'Tema claro'; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  /* copiar o pedido: cópia direta primeiro (funciona com a página aberta como arquivo), depois a área de transferência */
+  ['','2'].forEach(function(x){
+  var bt=document.getElementById('copiar'+x), lb=document.getElementById('copiarTxt'+x),
+      tx=document.getElementById('pedidoTxt'+x), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent='Copiado'; av.textContent='Pedido copiado.'; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent='Selecciona el texto y copia'; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);   /* se o navegador não responder, deixa o texto selecionado */
+    }else{ falhou(); }
+  });
+  });
+})();
+</script>
+</body>
+</html>

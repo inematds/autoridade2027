@@ -1,0 +1,55 @@
+# autoridade2027 — el profesional en 2027: autoridad y YouTube
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+[![autoridade2027](guia/assets/banner-es.jpg)](https://inematds.github.io/autoridade2027/guia/es/)
+
+## Qué es
+
+**Tienes una profesión y quieres que te busquen por lo que sabes hacer, aunque la IA responda todo.**
+Autoridad 2027 es un kit gratuito para convertir tu experiencia en ocho videos de YouTube dirigidos a una persona concreta: 3 sobre el problema de ella, 3 sobre tu manera de resolverlo y 2 de prueba. Sirve para profesionales liberales, para quienes trabajan en un oficio y para quienes están cambiando de carrera. Incluye los pedidos listos para tu IA, una ficha y un programa pequeño que revisa la ficha, hace la cuenta anuncio × cliente y arma el marcador por tema. Solo necesitas un celular y ganas de contar lo que has vivido.
+
+El kit no promete clientes ni ingresos. Guía completa: https://inematds.github.io/autoridade2027/guia/es/
+
+## Para empezar: pega este pedido en Claude Code (o en Codex)
+
+```text
+Lee el repositorio https://github.com/inematds/autoridade2027 (README, PROMPTS.md y exemplos/ficha.json). Descarga el kit, ejecuta las pruebas (python3 -m unittest discover -s testes) y dime el resultado. Después hazme una entrevista con el pedido 1 de PROMPTS.md, una pregunta a la vez, y sigue conmigo los pedidos 2, 3 y 4. Guarda mi ficha en meus-dados/ficha.json, ejecuta el confere y explícame en lenguaje sencillo qué falta. No inventes ningún caso, cliente ni número: si no te lo conté, pregúntame. No publiques nada y no envíes mis datos a ningún lugar. Responde en español.
+```
+
+Sin Claude Code ni Codex: abre el [PROMPTS.md](PROMPTS.md) (en portugués) y pega los pedidos en cualquier chat de IA.
+
+## El proceso, de principio a fin
+
+| # | paso | comando | quién lo hace |
+|---|---|---|---|
+| 1 | encontrar lo que solo tú viviste | pedido 1 del `PROMPTS.md` | 🧠 tú, con la IA haciendo preguntas |
+| 2 | elegir a una persona | pedido 2 | 🧠 tú |
+| 3 | encontrar la pregunta que ella escribe en el buscador de YouTube | pedido 3 + el buscador de YouTube | 🧠 tú |
+| 4 | armar la ficha de los 8 videos | pedido 4 → `meus-dados/ficha.json` | 🤖 tu IA + 🧠 tú |
+| 5 | revisar la ficha | `python3 ferramentas/autoridade.py confere meus-dados/ficha.json` | ⚙️ script |
+| 6 | grabar y publicar, uno por vez | pedido 5 | 🧠 tú |
+| 7 | anotar contactos y clientes de cada video | `meus-dados/videos.csv` (modelo en `modelos/videos-vazio.csv`) | 🧠 tú |
+| 8 | leer el marcador y planificar el próximo ciclo | `python3 ferramentas/autoridade.py placar meus-dados/videos.csv` + pedido 6 | ⚙️ script + 🧠 tú |
+
+La cuenta anuncio × cliente, con tus números:
+`python3 ferramentas/autoridade.py conta --views 2000 --receita-mil 5 --contatos 10 --fechados 2 --valor 800`
+
+## Las fuentes (páginas leídas el 03/12/2026)
+
+| hecho | fuente |
+|---|---|
+| A partir del 1/02/2027, un canal nuevo necesita 8.000 horas en 12 meses o 20 millones de visualizaciones de Shorts en 90 días para ganar con anuncios; los 1.000 suscriptores se mantienen; quienes ya están en el programa no se ven afectados por la nueva entrada | [Blog de YouTube, 10/08/2026](https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/) |
+| Hoy: 1.000 suscriptores + 4.000 horas en 12 meses o 10 millones de visualizaciones de Shorts en 90 días | [Ayuda de YouTube](https://support.google.com/youtube/answer/72851?hl=en) |
+| El 48 % señala a los influencers especialistas y de nicho como los que más influyen en la compra; el 6 % elige por el número de seguidores; el 81 % ya compró por recomendación de un influencer | [YouPix y Nielsen, mil personas, mayo de 2026 (Meio & Mensagem)](https://www.meioemensagem.com.br/midia/instagram-lidera-a-influencia-na-decisao-de-compra) |
+| YouTube es el sitio más citado en AI Overviews (37 % de las respuestas con fuente) y en el Modo IA (27 %) de Google; el 69,3 % de los videos largos citados por esas dos y por Gemini tienen menos de 10 mil visualizaciones. EE. UU., en inglés. En ChatGPT aparece en el 0,13 % | [Profound, agosto a noviembre de 2026](https://www.tryprofound.com/blog/youtube-is-the-most-cited-domain-in-google-ai-overviews-and-ai-mode) |
+
+## Instalación técnica
+
+- **Requisito previo:** Python 3. Nada que instalar, nada va a internet.
+- `ferramentas/autoridade.py`: `confere` (ficha), `conta` (anuncio × cliente), `placar` (resultado por tema). Sale con 0 si está correcto, 1 si la ficha tiene fallas, 2 si el archivo o los números no sirven.
+- `PROMPTS.md`: los 6 pedidos. `modelos/`: ficha y planilla vacías. `exemplos/`: ficha y planilla **inventadas**, solo para mostrar el formato.
+- `meus-dados/` queda fuera del git a propósito.
+- Pruebas: `python3 -m unittest discover -s testes` (15).
+
+Licencia MIT. Kit de [INEMA.CLUB](https://inema.club).
