@@ -1,0 +1,18 @@
+{
+  "_aviso": "Exemplo INVENTADO (contadora fictícia) só para mostrar o formato. Troque tudo pelo que você viveu.",
+  "quem": "dona de salão de beleza, com 4 funcionárias, que levou um susto com imposto este mês",
+  "problema": "não sabe quanto sobra no fim do mês e tem medo do imposto",
+  "resultado": "sabe o preço certo de cada serviço e quanto guardar para o imposto",
+  "busca": "quanto cobrar no salão para pagar imposto",
+  "proximo_passo": "uma conversa de 20 minutos para olhar os números do salão",
+  "videos": [
+    {"etapa": "problema", "titulo": "Seu salão vive cheio e não sobra dinheiro?", "vivido": "o que encontro no caixa quando abro a planilha de um salão"},
+    {"etapa": "problema", "titulo": "O imposto que pega dona de salão de surpresa", "vivido": "o susto que mais atendo nos meses de fechamento"},
+    {"etapa": "problema", "titulo": "Por que copiar o preço da vizinha quebra o seu salão", "vivido": "eu mesma copiei preço quando abri o escritório"},
+    {"etapa": "jeito", "titulo": "A conta de 3 linhas antes de dar desconto", "vivido": "a conta que faço em toda primeira reunião"},
+    {"etapa": "jeito", "titulo": "Separar o dinheiro do salão do seu: o passo que ninguém faz", "vivido": "o erro que levei 2 anos para corrigir"},
+    {"etapa": "jeito", "titulo": "Faturar mais não resolve: o que olhar antes", "vivido": "discordo do conselho comum e mostro por quê"},
+    {"etapa": "prova", "titulo": "Antes e depois: a tabela de preços refeita", "vivido": "a tabela de uma cliente, sem o nome dela", "autorizado": true},
+    {"etapa": "prova", "titulo": "O que não deu certo e o que mudei no método", "vivido": "um caso meu que falhou", "autorizado": true}
+  ]
+}

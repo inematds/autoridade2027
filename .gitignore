@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+meus-dados/
+guia/assets/*.log

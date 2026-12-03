@@ -1,0 +1,17 @@
+{
+  "quem": "",
+  "problema": "",
+  "resultado": "",
+  "busca": "",
+  "proximo_passo": "",
+  "videos": [
+    {"etapa": "problema", "titulo": "", "vivido": ""},
+    {"etapa": "problema", "titulo": "", "vivido": ""},
+    {"etapa": "problema", "titulo": "", "vivido": ""},
+    {"etapa": "jeito", "titulo": "", "vivido": ""},
+    {"etapa": "jeito", "titulo": "", "vivido": ""},
+    {"etapa": "jeito", "titulo": "", "vivido": ""},
+    {"etapa": "prova", "titulo": "", "vivido": "", "autorizado": false},
+    {"etapa": "prova", "titulo": "", "vivido": "", "autorizado": false}
+  ]
+}
