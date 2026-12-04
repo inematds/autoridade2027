@@ -1,4 +1,4 @@
-# autoridade2027 — o profissional em 2027: autoridade e YouTube
+# autoridade2027 — o profissional em 2027: autoridade no YouTube, nas redes e no seu site
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,6 +8,8 @@
 
 **Você tem uma profissão e quer ser procurado pelo que sabe fazer, mesmo com a IA respondendo tudo.**
 O Autoridade 2027 é um kit gratuito para transformar a sua experiência em oito vídeos no YouTube para uma pessoa certa: 3 sobre o problema dela, 3 sobre o seu jeito de resolver e 2 de prova. Serve para profissional liberal, quem trabalha com ofício e quem está mudando de carreira. Traz os pedidos prontos para a sua IA, uma ficha e um programa pequeno que confere a ficha, faz a conta anúncio × cliente e monta o placar por assunto. Precisa de um celular e de vontade de contar o que viveu.
+
+E não fica só no YouTube. Depois dos oito vídeos, as redes chamam para eles: toda postagem leva ao seu canal e ao seu site, e cada vídeo vira um carrossel de dicas com uma imagem final dos seus canais. O site é a sua casa, longe das regras de uma plataforma só. O degrau seguinte é um avatar seu explicando, com os kits de automação do INEMA. Comece simples, mas comece.
 
 O kit não promete cliente nem renda. Guia completo: https://inematds.github.io/autoridade2027/guia/
 
@@ -31,6 +33,10 @@ Sem Claude Code nem Codex: abra o [PROMPTS.md](PROMPTS.md) e cole os pedidos em 
 | 6 | gravar e publicar, um por vez | pedido 5 | 🧠 você |
 | 7 | anotar contatos e clientes de cada vídeo | `meus-dados/videos.csv` (modelo em `modelos/videos-vazio.csv`) | 🧠 você |
 | 8 | ler o placar e planejar o próximo ciclo | `python3 ferramentas/autoridade.py placar meus-dados/videos.csv` + pedido 6 | ⚙️ script + 🧠 você |
+| 9 | ter a sua casa: um site seu com os vídeos e o próximo passo | uma página simples | 🧠 você |
+| 10 | pôr a mesma chamada em toda postagem, bio e descrição | pedido 7 | 🤖 sua IA + 🧠 você |
+| 11 | um carrossel de dicas de cada vídeo, com imagem final dos seus canais | pedido 8 (ou o [carrossel-inema](https://github.com/inematds/carrossel-inema)) | 🤖 sua IA + 🧠 você |
+| 12 | depois: avatar seu e publicação automática, com o seu sim antes de publicar | [promoavatar3](https://github.com/inematds/promoavatar3), [yt-pubx](https://github.com/inematds/yt-pubx), [yt-pub-x3](https://github.com/inematds/yt-pub-x3), [inemaccbot](https://github.com/inematds/inemaccbot) | 🤖 robôs + 🧠 você aprova |
 
 A conta anúncio × cliente, com os seus números:
 `python3 ferramentas/autoridade.py conta --views 2000 --receita-mil 5 --contatos 10 --fechados 2 --valor 800`
@@ -48,7 +54,7 @@ A conta anúncio × cliente, com os seus números:
 
 - **Pré-requisito:** Python 3. Nada para instalar, nada vai para a internet.
 - `ferramentas/autoridade.py`: `confere` (ficha), `conta` (anúncio × cliente), `placar` (resultado por assunto). Sai 0 se está certo, 1 se a ficha tem falha, 2 se o arquivo ou os números não servem.
-- `PROMPTS.md`: os 6 pedidos. `modelos/`: ficha e planilha vazias. `exemplos/`: ficha e planilha **inventadas**, só para mostrar o formato.
+- `PROMPTS.md`: os 8 pedidos (6 do canal, 2 das redes). `modelos/`: ficha e planilha vazias. `exemplos/`: ficha e planilha **inventadas**, só para mostrar o formato.
 - `meus-dados/` fica fora do git de propósito.
 - Testes: `python3 -m unittest discover -s testes` (15).
 

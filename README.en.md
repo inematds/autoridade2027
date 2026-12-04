@@ -1,4 +1,4 @@
-# autoridade2027 — the professional in 2027: authority and YouTube
+# autoridade2027 — the professional in 2027: authority on YouTube, on social media, and on your own site
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,6 +8,8 @@
 
 **You have a profession and you want to be sought out for what you know how to do, even with AI answering everything.**
 Authority 2027 is a free kit that turns your experience into eight YouTube videos for one specific person: 3 about their problem, 3 about your way of solving it, and 2 as proof. It works for independent professionals, people who work in a trade, and people changing careers. It includes ready-made prompts for your AI, a sheet, and a small program that checks the sheet, runs the ad × customer math, and builds the scoreboard by topic. You need a phone and a willingness to tell what you've lived through.
+
+And it doesn't stop at YouTube. After the eight videos, social media points to them: every post leads to your channel and your site, and each video becomes a carousel of tips with a closing image of your channels. The site is your home, away from the rules of any single platform. The next step up is an avatar of you explaining, using INEMA's automation kits. Start simple, but start.
 
 The kit doesn't promise customers or income. Full guide: https://inematds.github.io/autoridade2027/guia/en/
 
@@ -31,6 +33,10 @@ Without Claude Code or Codex: open [PROMPTS.md](PROMPTS.md) (in Portuguese) and 
 | 6 | record and publish, one at a time | prompt 5 | 🧠 you |
 | 7 | note the contacts and customers from each video | `meus-dados/videos.csv` (template in `modelos/videos-vazio.csv`) | 🧠 you |
 | 8 | read the scoreboard and plan the next cycle | `python3 ferramentas/autoridade.py placar meus-dados/videos.csv` + prompt 6 | ⚙️ script + 🧠 you |
+| 9 | have your own home: a site of your own with the videos and the next step | a simple page | 🧠 you |
+| 10 | put the same call to action in every post, bio, and description | prompt 7 | 🤖 your AI + 🧠 you |
+| 11 | a carousel of tips from each video, with a closing image of your channels | prompt 8 (or [carrossel-inema](https://github.com/inematds/carrossel-inema)) | 🤖 your AI + 🧠 you |
+| 12 | later: an avatar of you and automatic publishing, with your OK before anything goes live | [promoavatar3](https://github.com/inematds/promoavatar3), [yt-pubx](https://github.com/inematds/yt-pubx), [yt-pub-x3](https://github.com/inematds/yt-pub-x3), [inemaccbot](https://github.com/inematds/inemaccbot) | 🤖 robots + 🧠 you approve |
 
 The ad × customer math, with your numbers:
 `python3 ferramentas/autoridade.py conta --views 2000 --receita-mil 5 --contatos 10 --fechados 2 --valor 800`
@@ -48,7 +54,7 @@ The ad × customer math, with your numbers:
 
 - **Prerequisite:** Python 3. Nothing to install, nothing goes to the internet.
 - `ferramentas/autoridade.py`: `confere` (sheet), `conta` (ad × customer), `placar` (result by topic). Exits 0 if correct, 1 if the sheet has a flaw, 2 if the file or the numbers are unusable.
-- `PROMPTS.md`: the 6 prompts. `modelos/`: empty sheet and spreadsheet. `exemplos/`: **made-up** sheet and spreadsheet, only to show the format.
+- `PROMPTS.md`: the 8 prompts (6 for the channel, 2 for social media). `modelos/`: blank profile sheet and spreadsheet. `exemplos/`: **made-up** profile sheet and spreadsheet, just to show the format.
 - `meus-dados/` is kept out of git on purpose.
 - Tests: `python3 -m unittest discover -s testes` (15).
 

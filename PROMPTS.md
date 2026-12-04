@@ -1,4 +1,4 @@
-# Os 6 pedidos prontos
+# Os 8 pedidos prontos
 
 Cole um por vez na sua IA (Claude, ChatGPT, Gemini). Troque o que está entre colchetes. Em todos vale a mesma regra: **a IA pergunta e organiza; a história é sua.** Se ela inventar um caso, um número ou um cliente, apague.
 
@@ -36,4 +36,16 @@ Vou gravar o vídeo [número e título]. Me dê só o esqueleto, em tópicos: a 
 
 ```text
 Estes são os meus vídeos, com assunto, visualizações, contatos e clientes de cada um: [cole a saída do placar ou a sua lista]. Se for uma lista, some por assunto primeiro. Diga, em linguagem simples, qual assunto traz mais conversa e cliente, qual traz só visualização e o que ainda não dá para concluir porque há poucos vídeos. Sugira UMA mudança para o próximo ciclo de 8 vídeos.
+```
+
+## 7. A chamada para o seu canal e o seu site
+
+```text
+Meu canal no YouTube é [nome ou link] e meu site é [endereço]. Quem eu ajudo: [quem]. O próximo passo que ofereço: [proximo_passo]. Escreva 3 opções de uma chamada curta (até 2 linhas), igual para todas as redes, que diga o que a pessoa encontra no canal e no site. Sem promessa de resultado e sem "link na bio" sozinho: o endereço aparece escrito. Depois escreva a versão para a bio e a versão para o fim da descrição dos vídeos.
+```
+
+## 8. Um carrossel de dicas a partir de um vídeo
+
+```text
+Este é o roteiro (ou a transcrição) do meu vídeo [título]: [cole aqui]. Monte um carrossel de 5 a 7 imagens para Instagram, TikTok, Facebook ou LinkedIn: na capa, o problema da pessoa em "você", em até 9 palavras; uma dica por imagem, só com o que eu disse no vídeo, em frase curta; na imagem final, o meu nome, o canal [nome] e o site [endereço], com a chamada do pedido 7. Não acrescente dica, dado ou número que não esteja no vídeo. Se faltar algo para fechar uma dica, pergunte. Escreva também a legenda do post, terminando com a chamada.
 ```
