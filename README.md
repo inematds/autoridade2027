@@ -13,6 +13,8 @@ E não fica só no YouTube. Depois dos oito vídeos, as redes chamam para eles: 
 
 O kit não promete cliente nem renda. Guia completo: https://inematds.github.io/autoridade2027/guia/
 
+🎬 Vídeo: https://www.youtube.com/watch?v=AvI653ovc2Q · Short: https://youtube.com/shorts/wpBmyAoGgJg
+
 ## Para começar: cole este pedido no Claude Code (ou no Codex)
 
 ```text

@@ -13,6 +13,8 @@ Y no se queda solo en YouTube. Después de los ocho videos, las redes llevan a e
 
 El kit no promete clientes ni ingresos. Guía completa: https://inematds.github.io/autoridade2027/guia/es/
 
+🎬 Vídeo: https://www.youtube.com/watch?v=AvI653ovc2Q · Short: https://youtube.com/shorts/wpBmyAoGgJg
+
 ## Para empezar: pega este pedido en Claude Code (o en Codex)
 
 ```text

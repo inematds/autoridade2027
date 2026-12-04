@@ -13,6 +13,8 @@ And it doesn't stop at YouTube. After the eight videos, social media points to t
 
 The kit doesn't promise customers or income. Full guide: https://inematds.github.io/autoridade2027/guia/en/
 
+🎬 Vídeo: https://www.youtube.com/watch?v=AvI653ovc2Q · Short: https://youtube.com/shorts/wpBmyAoGgJg
+
 ## To get started: paste this request into Claude Code (or Codex)
 
 ```text
