@@ -15,6 +15,8 @@ El kit no promete clientes ni ingresos. Guía completa: https://inematds.github.
 
 🎬 Vídeo: https://www.youtube.com/watch?v=AvI653ovc2Q · Short: https://youtube.com/shorts/wpBmyAoGgJg
 
+🎬 Video (el paso a paso de los 8 videos): https://www.youtube.com/watch?v=CSgD9qfQgAM · Short: https://youtube.com/shorts/8CyzIzVOe8w
+
 ## Para empezar: pega este pedido en Claude Code (o en Codex)
 
 ```text

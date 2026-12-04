@@ -15,6 +15,8 @@ The kit doesn't promise customers or income. Full guide: https://inematds.github
 
 🎬 Vídeo: https://www.youtube.com/watch?v=AvI653ovc2Q · Short: https://youtube.com/shorts/wpBmyAoGgJg
 
+🎬 Video (the step-by-step of the 8 videos): https://www.youtube.com/watch?v=CSgD9qfQgAM · Short: https://youtube.com/shorts/8CyzIzVOe8w
+
 ## To get started: paste this request into Claude Code (or Codex)
 
 ```text
