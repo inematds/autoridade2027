@@ -41,7 +41,7 @@ Estes são os meus vídeos, com assunto, visualizações, contatos e clientes de
 ## 7. A chamada para o seu canal e o seu site
 
 ```text
-Meu canal no YouTube é [nome ou link] e meu site é [endereço, ou "ainda não tenho"]. Quem eu ajudo: [a pessoa que você escolheu]. O próximo passo que ofereço: [ex.: uma conversa de 20 minutos]. Se eu ainda não tenho site, a chamada leva só ao canal. Escreva 3 opções de uma chamada curta (até 2 linhas), igual para todas as redes, que diga o que a pessoa encontra no canal e no site. Sem promessa de resultado e sem "link na bio" sozinho: o endereço aparece escrito. Depois escreva a versão para a bio e a versão para o fim da descrição dos vídeos.
+Meu canal no YouTube é [nome ou link] e meu site é [endereço, ou "ainda não tenho"]. Quem eu ajudo: [a pessoa que você escolheu]. O próximo passo que ofereço: [ex.: uma conversa de 20 minutos]. Se eu ainda não tenho site, a chamada leva só ao canal. Escreva 3 opções de uma chamada curta (até 2 linhas), igual para todas as redes, que diga o que a pessoa encontra no canal (e no site, se eu tiver; não invente endereço). Sem promessa de resultado e sem "link na bio" sozinho: o endereço aparece escrito. Depois escreva a versão para a bio e a versão para o fim da descrição dos vídeos.
 ```
 
 ## 8. Um carrossel de dicas a partir de um vídeo

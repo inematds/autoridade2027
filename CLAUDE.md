@@ -13,3 +13,4 @@ Kit "Autoridade 2027": uma pessoa, oito vídeos (3 do problema, 3 do seu jeito, 
 When I correct you, or you catch yourself making a mistake: before continuing, add the lesson as a one-line rule under ## Lessons, so it never happens again.
 
 ## Lessons
+- Retraduzir o guia: rodar o `traduz-pagina-codex.py` numa cópia (scratch) e enxertar só as seções mudadas em `guia/en|es`; rodar direto desfaz os ajustes manuais (banner-en/es, texto dos `<pre>`, "(in Portuguese)", números 1,000/R$) e a frase do "Você"/"A IA" sai no imperativo errado.
