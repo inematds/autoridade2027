@@ -16,16 +16,16 @@ The kit doesn't promise customers or income. Full guide: https://inematds.github
 ## To get started: paste this request into Claude Code (or Codex)
 
 ```text
-Read the repository https://github.com/inematds/autoridade2027 (README, PROMPTS.md and exemplos/ficha.json). Download the kit, run the tests (python3 -m unittest discover -s testes) and tell me the result. Then interview me with request 1 from PROMPTS.md, one question at a time, and follow requests 2, 3 and 4 with me. Save my sheet in meus-dados/ficha.json, run the confere command and explain to me in plain language what is missing. Don't invent any case, client or number: if I haven't told you, ask. Don't publish anything and don't send my data anywhere. Answer in English.
+Read the repository https://github.com/inematds/autoridade2027 (README, PROMPTS.en.md and exemplos/ficha.json). Download the kit, run the tests (python3 -m unittest discover -s testes) and tell me the result. Then interview me with request 1 from PROMPTS.en.md, one question at a time, and follow requests 2, 3 and 4 with me. Save my sheet in meus-dados/ficha.json, run the confere command and explain to me in plain language what is missing. Don't invent any case, client or number: if I haven't told you, ask. Don't publish anything and don't send my data anywhere. Answer in English.
 ```
 
-Without Claude Code or Codex: open [PROMPTS.md](PROMPTS.md) (in Portuguese) and paste the prompts into any AI chat.
+Without Claude Code or Codex: open [PROMPTS.en.md](PROMPTS.en.md) and paste the prompts into any AI chat.
 
 ## The process, from start to finish
 
 | # | step | command | who does it |
 |---|---|---|---|
-| 1 | find what only you have lived through | prompt 1 of `PROMPTS.md` | 🧠 you, with the AI asking questions |
+| 1 | find what only you have lived through | prompt 1 of `PROMPTS.en.md` | 🧠 you, with the AI asking questions |
 | 2 | choose one person | prompt 2 | 🧠 you |
 | 3 | find the question they type into YouTube search | prompt 3 + the YouTube search | 🧠 you |
 | 4 | build the sheet for the 8 videos | prompt 4 → `meus-dados/ficha.json` | 🤖 your AI + 🧠 you |
@@ -54,7 +54,7 @@ The ad × customer math, with your numbers:
 
 - **Prerequisite:** Python 3. Nothing to install, nothing goes to the internet.
 - `ferramentas/autoridade.py`: `confere` (sheet), `conta` (ad × customer), `placar` (result by topic). Exits 0 if correct, 1 if the sheet has a flaw, 2 if the file or the numbers are unusable.
-- `PROMPTS.md`: the 8 prompts (6 for the channel, 2 for social media). `modelos/`: blank profile sheet and spreadsheet. `exemplos/`: **made-up** profile sheet and spreadsheet, just to show the format.
+- `PROMPTS.en.md` (and `PROMPTS.md` in Portuguese): the 8 prompts (6 for the channel, 2 for social media). `modelos/`: blank profile sheet and spreadsheet. `exemplos/`: **made-up** profile sheet and spreadsheet, just to show the format.
 - `meus-dados/` is kept out of git on purpose.
 - Tests: `python3 -m unittest discover -s testes` (15).
 

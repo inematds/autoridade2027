@@ -16,16 +16,16 @@ El kit no promete clientes ni ingresos. Guía completa: https://inematds.github.
 ## Para empezar: pega este pedido en Claude Code (o en Codex)
 
 ```text
-Lee el repositorio https://github.com/inematds/autoridade2027 (README, PROMPTS.md y exemplos/ficha.json). Descarga el kit, ejecuta las pruebas (python3 -m unittest discover -s testes) y dime el resultado. Después hazme una entrevista con el pedido 1 de PROMPTS.md, una pregunta a la vez, y sigue conmigo los pedidos 2, 3 y 4. Guarda mi ficha en meus-dados/ficha.json, ejecuta el confere y explícame en lenguaje sencillo qué falta. No inventes ningún caso, cliente ni número: si no te lo conté, pregúntame. No publiques nada y no envíes mis datos a ningún lugar. Responde en español.
+Lee el repositorio https://github.com/inematds/autoridade2027 (README, PROMPTS.es.md y exemplos/ficha.json). Descarga el kit, ejecuta las pruebas (python3 -m unittest discover -s testes) y dime el resultado. Después hazme una entrevista con el pedido 1 de PROMPTS.es.md, una pregunta a la vez, y sigue conmigo los pedidos 2, 3 y 4. Guarda mi ficha en meus-dados/ficha.json, ejecuta el confere y explícame en lenguaje sencillo qué falta. No inventes ningún caso, cliente ni número: si no te lo conté, pregúntame. No publiques nada y no envíes mis datos a ningún lugar. Responde en español.
 ```
 
-Sin Claude Code ni Codex: abre el [PROMPTS.md](PROMPTS.md) (en portugués) y pega los pedidos en cualquier chat de IA.
+Sin Claude Code ni Codex: abre el [PROMPTS.es.md](PROMPTS.es.md) y pega los pedidos en cualquier chat de IA.
 
 ## El proceso, de principio a fin
 
 | # | paso | comando | quién lo hace |
 |---|---|---|---|
-| 1 | encontrar lo que solo tú viviste | pedido 1 del `PROMPTS.md` | 🧠 tú, con la IA haciendo preguntas |
+| 1 | encontrar lo que solo tú viviste | pedido 1 del `PROMPTS.es.md` | 🧠 tú, con la IA haciendo preguntas |
 | 2 | elegir a una persona | pedido 2 | 🧠 tú |
 | 3 | encontrar la pregunta que ella escribe en el buscador de YouTube | pedido 3 + el buscador de YouTube | 🧠 tú |
 | 4 | armar la ficha de los 8 videos | pedido 4 → `meus-dados/ficha.json` | 🤖 tu IA + 🧠 tú |
@@ -54,7 +54,7 @@ La cuenta anuncio × cliente, con tus números:
 
 - **Requisito previo:** Python 3. Nada que instalar, nada va a internet.
 - `ferramentas/autoridade.py`: `confere` (ficha), `conta` (anuncio × cliente), `placar` (resultado por tema). Sale con 0 si está correcto, 1 si la ficha tiene fallas, 2 si el archivo o los números no sirven.
-- `PROMPTS.md`: los 8 pedidos (6 del canal, 2 de las redes). `modelos/`: ficha y hoja de cálculo vacías. `exemplos/`: ficha y hoja de cálculo **inventadas**, solo para mostrar el formato.
+- `PROMPTS.es.md` (y `PROMPTS.md` en portugués): los 8 pedidos (6 del canal, 2 de las redes). `modelos/`: ficha y hoja de cálculo vacías. `exemplos/`: ficha y hoja de cálculo **inventadas**, solo para mostrar el formato.
 - `meus-dados/` queda fuera del git a propósito.
 - Pruebas: `python3 -m unittest discover -s testes` (15).
 
