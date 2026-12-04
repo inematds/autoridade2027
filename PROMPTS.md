@@ -29,7 +29,7 @@ Monte a minha ficha com estes campos: quem, problema, resultado, busca, proximo_
 ## 5. Roteiro de um vídeo, falado por mim
 
 ```text
-Vou gravar o vídeo [número e título]. Me dê só o esqueleto, em tópicos: a frase que abre (o problema dela, em "você"), 3 pontos, onde entra o que eu vivi ("[o que está no campo vivido]"), o que não funciona, e o próximo passo: [proximo_passo]. Não escreva a fala inteira: eu falo do meu jeito. Aponte o que eu preciso conferir antes de afirmar.
+Vou gravar o vídeo [número e título]. Me dê só o esqueleto, em tópicos: a frase que abre (o problema dela, em "você"), 3 pontos, onde entra o que eu vivi ("[o que está no campo vivido]"), o que não funciona, e o próximo passo: [o próximo passo que você oferece, ex.: uma conversa de 20 minutos]. Não escreva a fala inteira: eu falo do meu jeito. Aponte o que eu preciso conferir antes de afirmar.
 ```
 
 ## 6. Ler o placar
@@ -41,11 +41,11 @@ Estes são os meus vídeos, com assunto, visualizações, contatos e clientes de
 ## 7. A chamada para o seu canal e o seu site
 
 ```text
-Meu canal no YouTube é [nome ou link] e meu site é [endereço]. Quem eu ajudo: [quem]. O próximo passo que ofereço: [proximo_passo]. Escreva 3 opções de uma chamada curta (até 2 linhas), igual para todas as redes, que diga o que a pessoa encontra no canal e no site. Sem promessa de resultado e sem "link na bio" sozinho: o endereço aparece escrito. Depois escreva a versão para a bio e a versão para o fim da descrição dos vídeos.
+Meu canal no YouTube é [nome ou link] e meu site é [endereço, ou "ainda não tenho"]. Quem eu ajudo: [a pessoa que você escolheu]. O próximo passo que ofereço: [ex.: uma conversa de 20 minutos]. Se eu ainda não tenho site, a chamada leva só ao canal. Escreva 3 opções de uma chamada curta (até 2 linhas), igual para todas as redes, que diga o que a pessoa encontra no canal e no site. Sem promessa de resultado e sem "link na bio" sozinho: o endereço aparece escrito. Depois escreva a versão para a bio e a versão para o fim da descrição dos vídeos.
 ```
 
 ## 8. Um carrossel de dicas a partir de um vídeo
 
 ```text
-Este é o roteiro (ou a transcrição) do meu vídeo [título]: [cole aqui]. Monte um carrossel de 5 a 7 imagens para Instagram, TikTok, Facebook ou LinkedIn: na capa, o problema da pessoa em "você", em até 9 palavras; uma dica por imagem, só com o que eu disse no vídeo, em frase curta; na imagem final, o meu nome, o canal [nome] e o site [endereço], com a chamada do pedido 7. Não acrescente dica, dado ou número que não esteja no vídeo. Se faltar algo para fechar uma dica, pergunte. Escreva também a legenda do post, terminando com a chamada.
+Este é o roteiro (ou a transcrição) do meu vídeo [título]: [cole aqui]. Minha chamada, que escolhi antes: [cole aqui a chamada do pedido 7]. Monte um carrossel para Instagram, TikTok, Facebook ou LinkedIn: uma capa com o problema da pessoa em "você", em até 9 palavras; de 5 a 7 dicas, uma por imagem, só com o que eu disse no vídeo, em frase curta; e uma imagem final com o meu nome, o canal [nome] e o site [endereço, se tiver], com a minha chamada. Não acrescente dica, dado ou número que não esteja no vídeo. Se faltar algo para fechar uma dica, pergunte. Escreva também a legenda do post, terminando com a chamada.
 ```
