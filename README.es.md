@@ -4,6 +4,11 @@
 
 [![autoridade2027](guia/assets/banner-es.jpg)](https://inematds.github.io/autoridade2027/guia/es/)
 
+🎬 Videos del proyecto
+
+- Qué cambia en YouTube en 2027 · [Ver el video](https://www.youtube.com/watch?v=zoF4YJ2p7CI) · [Ver el Short](https://www.youtube.com/shorts/QEVmXHGKsvk)
+- Del video al carrusel de consejos · [Ver el video](https://www.youtube.com/watch?v=g9gq3cb6fSw) · [Ver el Short](https://www.youtube.com/shorts/GoZivMJYoCI)
+
 ## Qué es
 
 **Tienes una profesión y quieres que te busquen por lo que sabes hacer, aunque la IA responda todo.**
