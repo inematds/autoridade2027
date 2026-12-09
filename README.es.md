@@ -4,8 +4,10 @@
 
 [![autoridade2027](guia/assets/banner-es.jpg)](https://inematds.github.io/autoridade2027/guia/es/)
 
-🎬 Videos del proyecto
+🎬 Videos del proyecto (en portugués)
 
+- Más allá de YouTube · [YouTube](https://www.youtube.com/watch?v=AvI653ovc2Q) · [Short](https://www.youtube.com/shorts/wpBmyAoGgJg)
+- El paso a paso de los ocho videos · [YouTube](https://www.youtube.com/watch?v=CSgD9qfQgAM) · [Short](https://www.youtube.com/shorts/8CyzIzVOe8w)
 - Qué cambia en YouTube en 2027 · [Ver el video](https://www.youtube.com/watch?v=zoF4YJ2p7CI) · [Ver el Short](https://www.youtube.com/shorts/QEVmXHGKsvk)
 - Del video al carrusel de consejos · [Ver el video](https://www.youtube.com/watch?v=g9gq3cb6fSw) · [Ver el Short](https://www.youtube.com/shorts/GoZivMJYoCI)
 
@@ -18,9 +20,9 @@ Y no se queda solo en YouTube. Después de los ocho videos, las redes llevan a e
 
 El kit no promete clientes ni ingresos. Guía completa: https://inematds.github.io/autoridade2027/guia/es/
 
-🎬 Vídeo: https://www.youtube.com/watch?v=AvI653ovc2Q · Short: https://youtube.com/shorts/wpBmyAoGgJg
+ · Short: https://youtube.com/shorts/wpBmyAoGgJg
 
-🎬 Video (el paso a paso de los 8 videos): https://www.youtube.com/watch?v=CSgD9qfQgAM · Short: https://youtube.com/shorts/8CyzIzVOe8w
+ · Short: https://youtube.com/shorts/8CyzIzVOe8w
 
 ## Para empezar: pega este pedido en Claude Code (o en Codex)
 

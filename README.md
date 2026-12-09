@@ -6,6 +6,8 @@
 
 🎬 Vídeos do projeto
 
+- Além do YouTube · [YouTube](https://www.youtube.com/watch?v=AvI653ovc2Q) · [Short](https://www.youtube.com/shorts/wpBmyAoGgJg)
+- O passo a passo dos 8 vídeos · [YouTube](https://www.youtube.com/watch?v=CSgD9qfQgAM) · [Short](https://www.youtube.com/shorts/8CyzIzVOe8w)
 - O que muda no YouTube em 2027 · [Assistir ao vídeo](https://www.youtube.com/watch?v=zoF4YJ2p7CI) · [Assistir ao Short](https://www.youtube.com/shorts/QEVmXHGKsvk)
 - Do vídeo ao carrossel de dicas · [Assistir ao vídeo](https://www.youtube.com/watch?v=g9gq3cb6fSw) · [Assistir ao Short](https://www.youtube.com/shorts/GoZivMJYoCI)
 
@@ -18,9 +20,9 @@ E não fica só no YouTube. Depois dos oito vídeos, as redes chamam para eles: 
 
 O kit não promete cliente nem renda. Guia completo: https://inematds.github.io/autoridade2027/guia/
 
-🎬 Vídeo: https://www.youtube.com/watch?v=AvI653ovc2Q · Short: https://youtube.com/shorts/wpBmyAoGgJg
+ · Short: https://youtube.com/shorts/wpBmyAoGgJg
 
-🎬 Vídeo (o passo a passo dos 8 vídeos): https://www.youtube.com/watch?v=CSgD9qfQgAM · Short: https://youtube.com/shorts/8CyzIzVOe8w
+ · Short: https://youtube.com/shorts/8CyzIzVOe8w
 
 ## Para começar: cole este pedido no Claude Code (ou no Codex)
 
